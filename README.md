@@ -2,7 +2,7 @@
 
 Ultimo aggiornamento: 23 Aprile 2026
 
-SubaDrive ("noi", "nostro") si impegna a proteggere la privacy degli utenti. Questa informativa descrive come vengono gestite le informazioni all'interno dell'applicazione.
+SubaDrive, si impegna a proteggere la privacy degli utenti. Questa informativa descrive come vengono gestite le informazioni all'interno dell'applicazione.
 
 ## 1. Tipologia di dati trattati
 L'applicazione SubaDrive è uno strumento ad uso professionale. I dati gestiti riguardano esclusivamente l'utilizzo dei mezzi aziendali.
@@ -20,4 +20,4 @@ L'applicazione **non raccoglie dati di geolocalizzazione (GPS)** in background, 
 I dati dei chilometri vengono conservati sul server aziendale collegato per il tempo strettamente necessario alle finalità amministrative e contabili interne.
 
 ## 5. Contatti
-Per chiarimenti su come i dati vengono gestiti dal sistema gestionale, puoi contattare l'amministratore di sistema all'indirizzo: [INSERISCI LA TUA EMAIL QUI]
+Per chiarimenti su come i dati vengono gestiti dal sistema gestionale, puoi contattare l'amministratore di sistema all'indirizzo: [imax82@gmail.com]
